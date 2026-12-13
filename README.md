@@ -19,6 +19,7 @@
 
 | | Project | What it is | Built with |
 | :--- | :--- | :--- | :--- |
+| `008 ★` | **[Mova](https://ryanmwakio.vercel.app/projects/mova)** · *flagship* | Event-ticketing platform: storefront, organizer console, Flutter app & AI triage on one API | NestJS · Next.js · Flutter · Postgres · Redis |
 | `007` | **[PMS](https://pms-eosin-seven.vercel.app)** | Project management suite: Kanban, sprints, timelines, real-time collaboration | Vue 3 · Nuxt · Laravel · WebSockets |
 | `006` | **[EstateCore](https://estatecore-one.vercel.app/)** | Property operations platform for renters, buyers and property teams | Next.js · TypeScript · Node.js · PostgreSQL |
 | `005` | **[TMS Global](https://tms-dun.vercel.app/)** | Travel booking for hotels, tours, transport and dining across regions | Next.js · TypeScript · Node.js · PostgreSQL |
