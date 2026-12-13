@@ -6,8 +6,9 @@
 
 > **A full-stack software developer** who turns messy business problems into clean, fast and dependable products, owning the whole path: the data model, the API contract, the interface and the pipeline that ships it.
 
-| `01` | **Full-stack** | Comfortable on every layer, from Postgres schemas and queue workers to pixel-tight React and Vue interfaces. No hand-off gaps. |
+| | Term | Definition |
 | :--- | :--- | :--- |
+| `01` | **Full-stack** | Comfortable on every layer, from Postgres schemas and queue workers to pixel-tight React and Vue interfaces. No hand-off gaps. |
 | `02` | **Systems thinker** | Designs the boundaries first: clear API contracts (REST & GraphQL), typed domains and services that scale without a rewrite. |
 | `03` | **Product-minded** | Builds for the person using it. Booking flows, dashboards and ticketing that feel fast, obvious and trustworthy. |
 | `04` | **Shipper** | Docker, CI/CD, Nginx, cloud. Code isn't done until it's deployed, monitored and quietly doing its job in production. |
@@ -18,13 +19,13 @@
 
 | | Project | What it is | Built with |
 | :--- | :--- | :--- | :--- |
-| `007 /` | **[PMS](https://pms-eosin-seven.vercel.app)** | Project management suite: Kanban, sprints, timelines, real-time collaboration | Vue 3 · Nuxt · Laravel · WebSockets |
-| `006 /` | **[EstateCore](https://estatecore-one.vercel.app/)** | Property operations platform for renters, buyers and property teams | Next.js · TypeScript · Node.js · PostgreSQL |
-| `005 /` | **[TMS Global](https://tms-dun.vercel.app/)** | Travel booking for hotels, tours, transport and dining across regions | Next.js · TypeScript · Node.js · PostgreSQL |
-| `004 /` | **[Ecommerce B2B](https://vietnamfactoryb2b.com/)** | Wholesale marketplace with bulk ordering and tiered pricing | Laravel · Vue · Nuxt · Docker |
-| `003 /` | **[General ticketing](https://ticketsasa.com/)** | Ticketing with capacity control and integrated payments | Laravel · Vue · Payments |
-| `002 /` | **[Real estate API](https://urbancribs.onrender.com/)** | REST API for listings, search and filters serving web & mobile | Node.js · Express · MySQL |
-| `001 /` | **[Event ticketing](https://tickit-frontend.vercel.app/)** | Web + mobile + API with a shared GraphQL contract | Next.js · NestJS · GraphQL · Flutter |
+| `007` | **[PMS](https://pms-eosin-seven.vercel.app)** | Project management suite: Kanban, sprints, timelines, real-time collaboration | Vue 3 · Nuxt · Laravel · WebSockets |
+| `006` | **[EstateCore](https://estatecore-one.vercel.app/)** | Property operations platform for renters, buyers and property teams | Next.js · TypeScript · Node.js · PostgreSQL |
+| `005` | **[TMS Global](https://tms-dun.vercel.app/)** | Travel booking for hotels, tours, transport and dining across regions | Next.js · TypeScript · Node.js · PostgreSQL |
+| `004` | **[Ecommerce B2B](https://vietnamfactoryb2b.com/)** | Wholesale marketplace with bulk ordering and tiered pricing | Laravel · Vue · Nuxt · Docker |
+| `003` | **[General ticketing](https://ticketsasa.com/)** | Ticketing with capacity control and integrated payments | Laravel · Vue · Payments |
+| `002` | **[Real estate API](https://urbancribs.onrender.com/)** | REST API for listings, search and filters serving web & mobile | Node.js · Express · MySQL |
+| `001` | **[Event ticketing](https://tickit-frontend.vercel.app/)** | Web + mobile + API with a shared GraphQL contract | Next.js · NestJS · GraphQL · Flutter |
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
