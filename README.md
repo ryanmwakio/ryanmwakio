@@ -1,4 +1,4 @@
-<a href="https://github.com/ryanmwakio/portfolio"><img src="./assets/banner.svg" alt="ryanmwakio.dev — Software engineered, from a first commit to a production launch." width="100%" /></a>
+<a href="https://ryanmwakio.vercel.app"><img src="./assets/banner.svg" alt="ryanmwakio.vercel.app — Software engineered, from a first commit to a production launch." width="100%" /></a>
 
 <h3>
   <code>/ˈraɪ.ən mwɑːˈkiː.oʊ/</code> &nbsp;·&nbsp; <em>noun</em>
@@ -59,6 +59,7 @@ Start with an email, or message me on LinkedIn if you prefer async.
 <a href="mailto:ryanmwakio6@gmail.com"><img src="https://img.shields.io/badge/Email_me_↗-E5191F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
 <a href="https://www.linkedin.com/in/ryanmwakio/"><img src="https://img.shields.io/badge/LinkedIn-141414?style=for-the-badge&logo=linkedin&logoColor=E5191F" alt="LinkedIn" /></a>
 <a href="https://www.figma.com/@ryanmwakio"><img src="https://img.shields.io/badge/Figma-141414?style=for-the-badge&logo=figma&logoColor=E5191F" alt="Figma" /></a>
+<a href="https://ryanmwakio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-E5191F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/ryanmwakio/portfolio"><img src="https://img.shields.io/badge/Portfolio_source-141414?style=for-the-badge&logo=github&logoColor=E5191F" alt="Portfolio source" /></a>
 
-<sub>Nairobi, Kenya · still shipping. Somehow.</sub>
+<sub>still shipping. Somehow.</sub>
