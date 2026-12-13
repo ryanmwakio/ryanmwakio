@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Keep calm and git push">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#1f1f1f" stroke-width="1"/>
+    </pattern>
+    <style>
+      .sans{font-family:'Inter Tight','Inter','Helvetica Neue',Arial,sans-serif;font-weight:700;letter-spacing:-0.04em}
+      .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic}
+      .mono{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-weight:700}
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="28" fill="#141414"/>
+  <rect width="1200" height="300" rx="28" fill="url(#grid)"/>
+  <g transform="rotate(-4 600 150)">
+    <rect x="510" y="30" width="180" height="240" rx="16" fill="#e5191f"/>
+    <text x="600" y="100" text-anchor="middle" class="sans" font-size="36" fill="#fff">KEEP</text>
+    <text x="600" y="136" text-anchor="middle" class="sans" font-size="36" fill="#fff">CALM</text>
+    <text x="600" y="184" text-anchor="middle" class="serif" font-size="38" fill="#fff">and</text>
+    <text x="600" y="232" text-anchor="middle" class="mono" font-size="28" fill="#fff">git push</text>
+  </g>
+</svg>

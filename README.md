@@ -1,31 +1,63 @@
-<h1>Hi 👋, I'm Ryan</h1>
-<p>Currently arguing with computers and occasionally winning 🤝</p>
-<h2>🚀 Languages and Tools I Use</h2>
-<p><a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="42" height="42" /></a>
-<a target="_blank" href="https://reactnative.dev/img/header_logo.svg" style="display: inline-block;"><img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="42" height="42" /></a>
-<a target="_blank" href="https://www.chartjs.org/media/logo-title.svg" style="display: inline-block;"><img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/nuxtjs/nuxtjs-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/nuxtjs/nuxtjs-icon.svg" alt="nuxtjs" width="42" height="42" /></a>
-<a target="_blank" href="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" style="display: inline-block;"><img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="42" height="42" /></a></p>
+<a href="https://github.com/ryanmwakio/portfolio"><img src="./assets/banner.svg" alt="ryanmwakio.dev — Software engineered, from a first commit to a production launch." width="100%" /></a>
+
+<h3>
+  <code>/ˈraɪ.ən mwɑːˈkiː.oʊ/</code> &nbsp;·&nbsp; <em>noun</em>
+</h3>
+
+> **A full-stack software developer** who turns messy business problems into clean, fast and dependable products, owning the whole path: the data model, the API contract, the interface and the pipeline that ships it.
+
+| `01` | **Full-stack** | Comfortable on every layer, from Postgres schemas and queue workers to pixel-tight React and Vue interfaces. No hand-off gaps. |
+| :--- | :--- | :--- |
+| `02` | **Systems thinker** | Designs the boundaries first: clear API contracts (REST & GraphQL), typed domains and services that scale without a rewrite. |
+| `03` | **Product-minded** | Builds for the person using it. Booking flows, dashboards and ticketing that feel fast, obvious and trustworthy. |
+| `04` | **Shipper** | Docker, CI/CD, Nginx, cloud. Code isn't done until it's deployed, monitored and quietly doing its job in production. |
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## Selected *work*
+
+| | Project | What it is | Built with |
+| :--- | :--- | :--- | :--- |
+| `007 /` | **[PMS](https://pms-eosin-seven.vercel.app)** | Project management suite: Kanban, sprints, timelines, real-time collaboration | Vue 3 · Nuxt · Laravel · WebSockets |
+| `006 /` | **[EstateCore](https://estatecore-one.vercel.app/)** | Property operations platform for renters, buyers and property teams | Next.js · TypeScript · Node.js · PostgreSQL |
+| `005 /` | **[TMS Global](https://tms-dun.vercel.app/)** | Travel booking for hotels, tours, transport and dining across regions | Next.js · TypeScript · Node.js · PostgreSQL |
+| `004 /` | **[Ecommerce B2B](https://vietnamfactoryb2b.com/)** | Wholesale marketplace with bulk ordering and tiered pricing | Laravel · Vue · Nuxt · Docker |
+| `003 /` | **[General ticketing](https://ticketsasa.com/)** | Ticketing with capacity control and integrated payments | Laravel · Vue · Payments |
+| `002 /` | **[Real estate API](https://urbancribs.onrender.com/)** | REST API for listings, search and filters serving web & mobile | Node.js · Express · MySQL |
+| `001 /` | **[Event ticketing](https://tickit-frontend.vercel.app/)** | Web + mobile + API with a shared GraphQL contract | Next.js · NestJS · GraphQL · Flutter |
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## Idea → *Architecture\** → Launch
+
+| `01 / Discover` | `02 / Build` | `03 / Launch` |
+| :--- | :--- | :--- |
+| I study your business, users and constraints. | Short, visible iterations with working software every week. | Shipped, monitored and handed over cleanly. |
+| Intro call · Brief & scope · Architecture & plan | Data model & API · Interface & flows · Tests & reviews | CI/CD & cloud · Observability · Support & iteration |
+
+## The *toolbox*
+
+**Frontend** &nbsp; <img src="https://img.shields.io/badge/TypeScript-141414?style=for-the-badge&logo=typescript&logoColor=E5191F" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-141414?style=for-the-badge&logo=react&logoColor=E5191F" alt="React" /> <img src="https://img.shields.io/badge/Next.js-141414?style=for-the-badge&logo=nextdotjs&logoColor=E5191F" alt="Next.js" /> <img src="https://img.shields.io/badge/Vue-141414?style=for-the-badge&logo=vuedotjs&logoColor=E5191F" alt="Vue" /> <img src="https://img.shields.io/badge/Nuxt-141414?style=for-the-badge&logo=nuxt&logoColor=E5191F" alt="Nuxt" /> <img src="https://img.shields.io/badge/Tailwind-141414?style=for-the-badge&logo=tailwindcss&logoColor=E5191F" alt="Tailwind" /> 
+
+**Backend** &nbsp; <img src="https://img.shields.io/badge/Node.js-141414?style=for-the-badge&logo=nodedotjs&logoColor=E5191F" alt="Node.js" /> <img src="https://img.shields.io/badge/NestJS-141414?style=for-the-badge&logo=nestjs&logoColor=E5191F" alt="NestJS" /> <img src="https://img.shields.io/badge/Laravel-141414?style=for-the-badge&logo=laravel&logoColor=E5191F" alt="Laravel" /> <img src="https://img.shields.io/badge/PHP-141414?style=for-the-badge&logo=php&logoColor=E5191F" alt="PHP" /> <img src="https://img.shields.io/badge/Python-141414?style=for-the-badge&logo=python&logoColor=E5191F" alt="Python" /> <img src="https://img.shields.io/badge/GraphQL-141414?style=for-the-badge&logo=graphql&logoColor=E5191F" alt="GraphQL" /> 
+
+**Data** &nbsp; <img src="https://img.shields.io/badge/PostgreSQL-141414?style=for-the-badge&logo=postgresql&logoColor=E5191F" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MySQL-141414?style=for-the-badge&logo=mysql&logoColor=E5191F" alt="MySQL" /> <img src="https://img.shields.io/badge/MongoDB-141414?style=for-the-badge&logo=mongodb&logoColor=E5191F" alt="MongoDB" /> <img src="https://img.shields.io/badge/Redis-141414?style=for-the-badge&logo=redis&logoColor=E5191F" alt="Redis" /> <img src="https://img.shields.io/badge/RabbitMQ-141414?style=for-the-badge&logo=rabbitmq&logoColor=E5191F" alt="RabbitMQ" /> 
+
+**Mobile** &nbsp; <img src="https://img.shields.io/badge/Flutter-141414?style=for-the-badge&logo=flutter&logoColor=E5191F" alt="Flutter" /> <img src="https://img.shields.io/badge/React_Native-141414?style=for-the-badge&logo=react&logoColor=E5191F" alt="React_Native" /> <img src="https://img.shields.io/badge/Dart-141414?style=for-the-badge&logo=dart&logoColor=E5191F" alt="Dart" /> 
+
+**Ops** &nbsp; <img src="https://img.shields.io/badge/Docker-141414?style=for-the-badge&logo=docker&logoColor=E5191F" alt="Docker" /> <img src="https://img.shields.io/badge/Kubernetes-141414?style=for-the-badge&logo=kubernetes&logoColor=E5191F" alt="Kubernetes" /> <img src="https://img.shields.io/badge/Nginx-141414?style=for-the-badge&logo=nginx&logoColor=E5191F" alt="Nginx" /> <img src="https://img.shields.io/badge/Google_Cloud-141414?style=for-the-badge&logo=googlecloud&logoColor=E5191F" alt="Google_Cloud" /> <img src="https://img.shields.io/badge/Linux-141414?style=for-the-badge&logo=linux&logoColor=E5191F" alt="Linux" /> <img src="https://img.shields.io/badge/Grafana-141414?style=for-the-badge&logo=grafana&logoColor=E5191F" alt="Grafana" /> 
+
+**Quality** &nbsp; <img src="https://img.shields.io/badge/Jest-141414?style=for-the-badge&logo=jest&logoColor=E5191F" alt="Jest" /> <img src="https://img.shields.io/badge/Cypress-141414?style=for-the-badge&logo=cypress&logoColor=E5191F" alt="Cypress" /> <img src="https://img.shields.io/badge/Postman-141414?style=for-the-badge&logo=postman&logoColor=E5191F" alt="Postman" /> <img src="https://img.shields.io/badge/Figma-141414?style=for-the-badge&logo=figma&logoColor=E5191F" alt="Figma" /> <img src="https://img.shields.io/badge/Git-141414?style=for-the-badge&logo=git&logoColor=E5191F" alt="Git" /> 
+
+<img src="./assets/keepcalm.svg" width="100%" alt="Keep calm and git push" />
+
+## Getting started with me *is simple*
+
+Start with an email, or message me on LinkedIn if you prefer async.
+
+<a href="mailto:ryanmwakio6@gmail.com"><img src="https://img.shields.io/badge/Email_me_↗-E5191F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+<a href="https://www.linkedin.com/in/ryanmwakio/"><img src="https://img.shields.io/badge/LinkedIn-141414?style=for-the-badge&logo=linkedin&logoColor=E5191F" alt="LinkedIn" /></a>
+<a href="https://www.figma.com/@ryanmwakio"><img src="https://img.shields.io/badge/Figma-141414?style=for-the-badge&logo=figma&logoColor=E5191F" alt="Figma" /></a>
+<a href="https://github.com/ryanmwakio/portfolio"><img src="https://img.shields.io/badge/Portfolio_source-141414?style=for-the-badge&logo=github&logoColor=E5191F" alt="Portfolio source" /></a>
+
+<sub>Nairobi, Kenya · still shipping. Somehow.</sub>
